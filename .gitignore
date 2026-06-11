@@ -1,0 +1,14 @@
+config.json
+
+*.png
+*.jpg
+*.jpeg
+
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+
+.vscode/
+.idea/
