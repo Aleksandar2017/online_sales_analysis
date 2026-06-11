@@ -23,6 +23,23 @@ class ProductManager:
             product: Product instance to be added.
         """
         self.products.append(product)
+        
+    def remove_product_by_name(self, product_name: str) -> bool:
+        """
+        Remove a product from the inventory by product name.
+
+        Args:
+            product_name: Name of the product to remove.
+
+        Returns:
+            True if the product was removed, otherwise False.
+        """
+        for product in self.products:
+            if product.name.lower() == product_name.lower():
+                self.products.remove(product)
+                return True
+
+        return False
 
     def display_products(self) -> None:
         """Display all available products."""
